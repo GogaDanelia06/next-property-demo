@@ -10,9 +10,9 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="bg-ink text-cream">
       <div className="container-content grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <span className="font-display text-2xl font-semibold tracking-[0.28em]">NEXT</span>
+          <span className="font-display text-2xl font-semibold tracking-[0.28em]">Solara</span>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-cream/60">
-            {company.tagline} Branded residences across Georgia, the UAE and Kenya.
+            {company.tagline} Branded residences across Velarra, the Marran Emirates and Zamara.
           </p>
           <div className="mt-6 flex gap-4 text-sm text-cream/70">
             <a href={company.social.instagram} className="hover:text-gold-light" target="_blank" rel="noreferrer">
@@ -77,7 +77,7 @@ export function Footer({ locale }: { locale: Locale }) {
         <div className="container-content flex flex-col items-center justify-between gap-3 py-6 text-xs text-cream/45 sm:flex-row">
           <p>© {year} {company.legalName}. All rights reserved.</p>
           <p className="text-cream/35">
-            Concept redesign · not affiliated with NEXT — built as a proposal demo.
+            Concept demo · Solara is a fictional brand created for a portfolio.
           </p>
         </div>
       </div>

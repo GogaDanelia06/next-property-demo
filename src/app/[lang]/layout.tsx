@@ -24,25 +24,25 @@ const sans = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "NEXT — Branded Residences in Georgia, UAE & Kenya",
-    template: "%s · NEXT",
+    default: "Solara — Branded Residences in Velarra, Marran Emirates & Zamara",
+    template: "%s · Solara",
   },
   description:
-    "NEXT develops hotel-branded residences with the world's leading hospitality names — Radisson Blu, Wyndham and more. Designed for lifestyle, built for yield.",
+    "Solara develops hotel-branded residences with the world's leading hospitality names — Belmara, Calvana and more. Designed for lifestyle, built for yield.",
   keywords: [
     "branded residences",
-    "Batumi real estate",
-    "Tbilisi apartments",
-    "property investment Georgia",
-    "Radisson Blu residences",
-    "Wyndham residences",
+    "Maravel real estate",
+    "Virenza apartments",
+    "property investment Velarra",
+    "Belmara residences",
+    "Calvana residences",
   ],
   openGraph: {
-    title: "NEXT — Branded Residences",
+    title: "Solara — Branded Residences",
     description:
-      "Hotel-branded residences across Georgia, the UAE and Kenya. Designed for lifestyle, built for yield.",
+      "Hotel-branded residences across Velarra, the Marran Emirates and Zamara. Designed for lifestyle, built for yield.",
     type: "website",
-    siteName: "NEXT",
+    siteName: "Solara",
   },
   robots: { index: true, follow: true },
 };
@@ -68,7 +68,7 @@ export default function LocaleLayout({
     "@id": `${SITE_URL}/#organization`,
     name: company.legalName,
     description:
-      "Developer of hotel-branded residences across Georgia, the UAE and Kenya.",
+      "Developer of hotel-branded residences across Velarra, the Marran Emirates and Zamara.",
     email: company.email,
     telephone: company.phone,
     url: SITE_URL,
@@ -79,7 +79,7 @@ export default function LocaleLayout({
       addressCountry: hq.country,
     },
     sameAs: Object.values(company.social),
-    areaServed: ["Georgia", "United Arab Emirates", "Kenya"],
+    areaServed: ["Velarra", "Marran Emirates", "Zamara"],
   };
 
   return (

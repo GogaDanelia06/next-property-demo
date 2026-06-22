@@ -39,7 +39,7 @@ export function Header({ locale }: { locale: Locale }) {
           href={base}
           className="font-display text-xl font-semibold tracking-[0.28em] text-ink"
         >
-          NEXT
+          Solara
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex">
@@ -82,7 +82,7 @@ export function Header({ locale }: { locale: Locale }) {
         <div className="fixed inset-0 z-50 flex flex-col bg-cream lg:hidden">
           <div className="container-content flex h-16 items-center justify-between">
             <span className="font-display text-xl font-semibold tracking-[0.28em] text-ink">
-              NEXT
+              Solara
             </span>
             <button
               type="button"

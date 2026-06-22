@@ -15,7 +15,7 @@ export function generateMetadata({
   return {
     title: "Investment",
     description:
-      "Why invest with NEXT: branded operation, tax-efficient markets and a managed-income model across Batumi, Tbilisi, Dubai and Kenya.",
+      "Why invest with Solara: branded operation, tax-efficient markets and a managed-income model across Maravel, Virenza, Halcyon City and Zamara.",
     alternates: alternatesFor(params.lang as Locale, "/invest"),
   };
 }
@@ -23,7 +23,7 @@ export function generateMetadata({
 const pillars = [
   {
     title: "Branded operation",
-    body: "Residences run to the standards of Radisson Blu and Wyndham — higher occupancy, higher nightly rates, lower vacancy risk.",
+    body: "Residences run to the standards of Belmara and Calvana — higher occupancy, higher nightly rates, lower vacancy risk.",
   },
   {
     title: "Tax-efficient markets",
@@ -44,7 +44,7 @@ export default function InvestPage({ params }: { params: { lang: string } }) {
         seed="invest"
         eyebrow="Where to invest"
         title="A disciplined approach to property income."
-        intro="NEXT only builds where tourism, tax and demand align — and only with operators that protect your yield."
+        intro="Solara only builds where tourism, tax and demand align — and only with operators that protect your yield."
       />
 
       <section className="bg-cream py-20">
@@ -104,7 +104,7 @@ export default function InvestPage({ params }: { params: { lang: string } }) {
             align="center"
             eyebrow="Run the numbers"
             title="Want a projection for a specific unit?"
-            intro="We'll build a personalised ROI model — purchase price, rental projection, fees and net yield — for any NEXT residence."
+            intro="We'll build a personalised ROI model — purchase price, rental projection, fees and net yield — for any Solara residence."
           />
           <Button href={`${base}/contacts`}>Request an ROI projection</Button>
         </Container>

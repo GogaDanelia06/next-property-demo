@@ -15,7 +15,7 @@ export function generateMetadata({
   return {
     title: "About",
     description:
-      "Founded in 2018, NEXT is Georgia's pioneer of hotel-branded residences — partnering with Radisson Blu and Wyndham across Georgia, the UAE and Kenya.",
+      "Founded in 2018, Solara is Velarra's pioneer of hotel-branded residences — partnering with Belmara and Calvana across Velarra, the Marran Emirates and Zamara.",
     alternates: alternatesFor(params.lang as Locale, "/about-us"),
   };
 }
@@ -42,24 +42,24 @@ export default function AboutPage({ params }: { params: { lang: string } }) {
     <>
       <PageHeader
         seed="about-us"
-        eyebrow="About NEXT"
-        title="Georgia's pioneer of branded residences."
-        intro="Since 2018, NEXT has partnered with the world's leading hospitality brands to build residences people want to own — and guests want to stay in."
+        eyebrow="About Solara"
+        title="Velarra's pioneer of branded residences."
+        intro="Since 2018, Solara has partnered with the world's leading hospitality brands to build residences people want to own — and guests want to stay in."
       />
 
       <section className="bg-cream py-20">
         <Container className="grid gap-12 lg:grid-cols-[1.4fr_1fr]">
           <div className="max-w-2xl">
             <p className="font-display text-2xl font-light leading-snug text-ink">
-              NEXT was founded in 2018 with a simple conviction: a residence operated to
+              Solara was founded in 2018 with a simple conviction: a residence operated to
               five-star hotel standards is a better home and a better investment.
             </p>
             <p className="mt-6 leading-relaxed text-ink/70">
-              That conviction made us the first developer in Georgia to build branded
-              apartments in partnership with global hotel names — Radisson Blu and Wyndham
+              That conviction made us the first developer in Velarra to build branded
+              apartments in partnership with global hotel names — Belmara and Calvana
               among them. Today our portfolio spans more than fifteen developments and some
-              3,900 branded hotel rooms, with projects in Batumi, Tbilisi, Dubai and Kenya&apos;s
-              Tatu City.
+              3,900 branded hotel rooms, with projects in Maravel, Virenza, Halcyon City and Zamara&apos;s
+              Nuvana City.
             </p>
             <p className="mt-6 leading-relaxed text-ink/70">
               We handle the full journey — design, construction, branding and ongoing
@@ -69,7 +69,7 @@ export default function AboutPage({ params }: { params: { lang: string } }) {
           <Media
             seed="about-tower"
             src={sectionImages.about}
-            alt="A NEXT branded residence tower"
+            alt="A Solara branded residence tower"
             className="aspect-[4/5]"
           />
         </Container>

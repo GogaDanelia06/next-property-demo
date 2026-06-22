@@ -1,5 +1,5 @@
 // Lightweight i18n scaffolding. The architecture supports all 7 languages the
-// live site offers; this demo fully populates English (`en`) and includes
+// brand targets; this demo fully populates English (`en`) and includes
 // Georgian (`ka`) navigation/labels as proof of the structure. Other locales
 // fall back to English copy until translations are supplied.
 
@@ -49,10 +49,10 @@ const en: Dict = {
     book: "Book a viewing",
   },
   hero: {
-    eyebrow: "Branded residences · Georgia · UAE · Kenya",
+    eyebrow: "Branded residences · Velarra · Marran Emirates · Zamara",
     title: "Own a five-star address.",
     subtitle:
-      "NEXT develops hotel-branded residences with the world's leading hospitality names — designed for lifestyle and built for yield.",
+      "Solara develops hotel-branded residences with the world's leading hospitality names — designed for lifestyle and built for yield.",
   },
   sections: {
     projects: "Signature developments",
@@ -79,10 +79,10 @@ const ka: Partial<Dict> = {
     book: "დაჯავშნე ჩვენება",
   },
   hero: {
-    eyebrow: "ბრენდირებული აპარტამენტები · საქართველო · UAE · კენია",
+    eyebrow: "ბრენდირებული აპარტამენტები · ველარა · მარანი · ზამარა",
     title: "ფლობდე ხუთვარსკვლავიან მისამართს.",
     subtitle:
-      "NEXT აშენებს სასტუმროს ბრენდის აპარტამენტებს მსოფლიოს წამყვან ჰოსპიტალითი ბრენდებთან ერთად.",
+      "Solara აშენებს სასტუმროს ბრენდის აპარტამენტებს მსოფლიოს წამყვან ჰოსპიტალითი ბრენდებთან ერთად.",
   },
 };
 
@@ -112,7 +112,7 @@ export function navLabel(
 // Single source of truth for the production origin (used by metadataBase,
 // JSON-LD, canonical/hreflang alternates, sitemap and robots).
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://next-property.com";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://solaragroup.com";
 
 // Internal locale codes -> valid BCP-47 hreflang values. Note "ua" -> "uk":
 // Ukrainian's language code is "uk"; "ua" is the country, invalid as hreflang.
@@ -137,7 +137,7 @@ export function languageAlternates(path: string): Record<string, string> {
 /**
  * Canonical + hreflang alternates for a page.
  * `path` is the locale-relative path (e.g. "" for home, "/projects",
- * "/projects/radisson") — do NOT include the locale prefix.
+ * "/projects/belmara") — do NOT include the locale prefix.
  */
 export function alternatesFor(locale: Locale, path: string) {
   return {

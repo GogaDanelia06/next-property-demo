@@ -15,7 +15,7 @@ export function generateMetadata({
   return {
     title: "Property management",
     description:
-      "NEXT's in-house property management runs your residence end-to-end — guests, housekeeping, maintenance and transparent payouts.",
+      "Solara's in-house property management runs your residence end-to-end — guests, housekeeping, maintenance and transparent payouts.",
     alternates: alternatesFor(params.lang as Locale, "/property-management"),
   };
 }

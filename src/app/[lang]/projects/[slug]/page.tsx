@@ -101,7 +101,7 @@ export default function ProjectDetailPage({
             <span className="px-1">/</span> {project.name}
           </nav>
           <span className="eyebrow text-gold-light">
-            {project.brand === "NEXT" ? project.category : `${project.brand} branded · ${project.category}`}
+            {project.brand === "Solara" ? project.category : `${project.brand} branded · ${project.category}`}
           </span>
           <h1 className="mt-3 max-w-3xl font-display text-4xl font-light leading-[1.05] sm:text-6xl">
             {project.name}
@@ -208,7 +208,7 @@ export default function ProjectDetailPage({
       {/* Other projects */}
       <section className="bg-sand/60 py-20">
         <Container>
-          <h2 className="font-display text-2xl font-light text-ink">More NEXT residences</h2>
+          <h2 className="font-display text-2xl font-light text-ink">More Solara residences</h2>
           <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {others.map((p) => (
               <ProjectCard key={p.slug} project={p} locale={locale} />

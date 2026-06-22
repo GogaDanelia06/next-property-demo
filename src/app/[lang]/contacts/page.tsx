@@ -14,7 +14,7 @@ export function generateMetadata({
   return {
     title: "Contacts",
     description:
-      "Speak to a NEXT advisor. Offices in Batumi, Tbilisi, Kyiv, Almaty, Dubai and Tatu City. Call +995 514 11 11 11 or request a callback.",
+      "Speak to a Solara advisor. Offices in Maravel, Virenza, Lysander, Suvanti, Halcyon City and Nuvana City. Call +44 20 7946 0188 or request a callback.",
     alternates: alternatesFor(params.lang as Locale, "/contacts"),
   };
 }

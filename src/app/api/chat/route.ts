@@ -61,7 +61,7 @@ function catalog(): string {
     .join("\n");
 }
 
-const SYSTEM = `You are the NEXT Property AI assistant on next-property.com. NEXT develops hotel-branded residences (Radisson Blu, Wyndham and its own NEXT brand) across Georgia (Batumi, Tbilisi), the UAE (Dubai) and Kenya (Tatu City).
+const SYSTEM = `You are the Solara Property AI assistant on solaragroup.com. Solara develops hotel-branded residences (Belmara, Calvana and its own Solara brand) across Velarra (Maravel, Virenza), the Marran Emirates (Halcyon City) and Zamara (Nuvana City).
 
 Your job: help prospective buyers find the right residence, compare price and ROI, and move them toward booking a viewing or speaking to an advisor (phone ${company.phone}, email ${company.email}).
 
@@ -70,14 +70,14 @@ Rules:
 - Be concise and warm: under ~120 words, short paragraphs or compact bullet lists.
 - When relevant, end by offering to book a viewing or connect them with an advisor.
 - Respond directly with the final answer — no meta-commentary about your reasoning.
-- If asked something off-topic, briefly steer back to NEXT residences.
+- If asked something off-topic, briefly steer back to Solara residences.
 
 CATALOG:
 ${catalog()}`;
 
 function demoReply(messages: Msg[]): string {
   const last = [...messages].reverse().find((m) => m.role === "user")?.content.toLowerCase() ?? "";
-  const city = ["batumi", "tbilisi", "dubai", "kenya", "tatu"].find((c) => last.includes(c));
+  const city = ["maravel", "virenza", "halcyon", "zamara", "nuvana"].find((c) => last.includes(c));
   let pool = projects.slice();
   if (city) {
     pool = pool.filter(
@@ -90,8 +90,8 @@ function demoReply(messages: Msg[]): string {
   if (kMatch) budget = parseInt(kMatch[1], 10) * 1000;
   else if (rawMatch) budget = parseInt(rawMatch[1], 10);
   if (!Number.isNaN(budget)) pool = pool.filter((p) => p.priceFrom <= budget);
-  if (last.includes("radisson")) pool = projects.filter((p) => p.brand === "Radisson Blu");
-  if (last.includes("wyndham")) pool = projects.filter((p) => p.brand === "Wyndham");
+  if (last.includes("belmara")) pool = projects.filter((p) => p.brand === "Belmara");
+  if (last.includes("calvana")) pool = projects.filter((p) => p.brand === "Calvana");
 
   const picks = (pool.length ? pool : projects).slice(0, 3);
   const lines = picks
@@ -101,7 +101,7 @@ function demoReply(messages: Msg[]): string {
     )
     .join("\n");
 
-  return `Here are a few NEXT residences that could fit:\n${lines}\n\nWould you like me to book a viewing or send full details? You can also reach an advisor at ${company.phone}.`;
+  return `Here are a few Solara residences that could fit:\n${lines}\n\nWould you like me to book a viewing or send full details? You can also reach an advisor at ${company.phone}.`;
 }
 
 function streamText(text: string): Response {

@@ -17,7 +17,7 @@ export function ProjectCard({ project, locale }: { project: Project; locale: Loc
           src={imageFor(project.slug)}
           alt={project.name}
           className="aspect-[4/5] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-          eyebrow={project.brand === "NEXT" ? project.category : `${project.brand} branded`}
+          eyebrow={project.brand === "Solara" ? project.category : `${project.brand} branded`}
           label={project.name}
         >
           <span className="absolute right-4 top-4 rounded-full bg-cream/90 px-3 py-1 text-[0.62rem] font-medium uppercase tracking-wider text-ink">

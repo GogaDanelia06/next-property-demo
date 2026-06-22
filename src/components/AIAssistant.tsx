@@ -6,8 +6,8 @@ import { cn } from "@/lib/utils";
 type Msg = { role: "user" | "assistant"; content: string };
 
 const SUGGESTIONS = [
-  "2-bed in Batumi under $150k",
-  "Which projects are Radisson-branded?",
+  "2-bed in Maravel under $150k",
+  "Which projects are Belmara-branded?",
   "What ROI can I expect?",
   "Help me book a viewing",
 ];
@@ -56,7 +56,7 @@ export function AIAssistant() {
         copy[copy.length - 1] = {
           role: "assistant",
           content:
-            "Sorry — I couldn't reach the assistant just now. Please call +995 514 11 11 11 or email info@nextgroup.ge.",
+            "Sorry — I couldn't reach the assistant just now. Please call +44 20 7946 0188 or email info@solaragroup.com.",
         };
         return copy;
       });
@@ -77,17 +77,17 @@ export function AIAssistant() {
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ink/40" />
           <span className="relative inline-flex h-2 w-2 rounded-full bg-ink" />
         </span>
-        {open ? "Close" : "Ask NEXT AI"}
+        {open ? "Close" : "Ask Solara AI"}
       </button>
 
       {open ? (
         <div className="fixed bottom-24 right-5 z-50 flex h-[34rem] w-[min(24rem,calc(100vw-2.5rem))] flex-col overflow-hidden rounded-3xl border border-ink/10 bg-cream shadow-2xl shadow-ink/30">
           <div className="flex items-center gap-3 border-b border-ink/10 bg-ink px-5 py-4 text-cream">
             <div className="flex h-9 w-9 items-center justify-center rounded-full bg-gold font-display text-sm font-bold text-ink">
-              N
+              S
             </div>
             <div>
-              <p className="text-sm font-semibold">NEXT Property Assistant</p>
+              <p className="text-sm font-semibold">Solara Property Assistant</p>
               <p className="text-[0.7rem] text-cream/55">AI · replies in seconds</p>
             </div>
           </div>
@@ -96,7 +96,7 @@ export function AIAssistant() {
             {messages.length === 0 ? (
               <div className="space-y-4">
                 <div className="max-w-[85%] rounded-2xl rounded-tl-sm bg-white px-4 py-3 text-sm text-ink shadow-sm">
-                  Hi 👋 I can help you find the right NEXT residence, compare ROI, or book
+                  Hi 👋 I can help you find the right Solara residence, compare ROI, or book
                   a viewing. What are you looking for?
                 </div>
                 <div className="flex flex-wrap gap-2">

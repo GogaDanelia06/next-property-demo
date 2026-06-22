@@ -99,11 +99,11 @@ export default function HomePage({ params }: { params: { lang: string } }) {
             In partnership with the world&apos;s leading hospitality brands
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-4 font-display text-2xl font-light text-ink/70">
-            <span>Radisson Blu</span>
+            <span>Belmara</span>
             <span className="text-ink/20">/</span>
-            <span>Wyndham</span>
+            <span>Calvana</span>
             <span className="text-ink/20">/</span>
-            <span>NEXT</span>
+            <span>Solara</span>
           </div>
         </Container>
       </section>
@@ -115,7 +115,7 @@ export default function HomePage({ params }: { params: { lang: string } }) {
             <SectionHeading
               eyebrow={t.sections.projects}
               title="Residences that work while you live."
-              intro="Each NEXT development is operated to hotel standards, so ownership stays effortless and income keeps flowing."
+              intro="Each Solara development is operated to hotel standards, so ownership stays effortless and income keeps flowing."
             />
             <Link
               href={`${base}/projects`}
@@ -178,7 +178,7 @@ export default function HomePage({ params }: { params: { lang: string } }) {
             <Media
               seed="management-suite"
               src={sectionImages.management}
-              alt="Managed NEXT residence interior"
+              alt="Managed Solara residence interior"
               className="aspect-[4/3]"
             />
           </Reveal>

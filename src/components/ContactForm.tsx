@@ -15,7 +15,7 @@ export function ContactForm({ projectNames }: { projectNames: string[] }) {
         <h3 className="mt-4 font-display text-2xl font-light text-ink">Thank you.</h3>
         <p className="mt-2 text-sm text-ink/65">
           An advisor will be in touch within one business day. For anything urgent,
-          call +995 514 11 11 11.
+          call +44 20 7946 0188.
         </p>
       </div>
     );
@@ -72,7 +72,7 @@ export function ContactForm({ projectNames }: { projectNames: string[] }) {
           className="mt-0.5 h-4 w-4 accent-gold"
         />
         <span>
-          I consent to NEXT processing my data to respond to my enquiry, in line with the
+          I consent to Solara processing my data to respond to my enquiry, in line with the
           privacy policy.
         </span>
       </label>

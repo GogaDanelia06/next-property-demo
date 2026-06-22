@@ -11,46 +11,46 @@ export function generateMetadata({
 }): Metadata {
   return {
     title: "News",
-    description: "Latest from NEXT — launches, construction milestones and market insight.",
+    description: "Latest from Solara — launches, construction milestones and market insight.",
     alternates: alternatesFor(params.lang as Locale, "/news"),
   };
 }
 
 const articles = [
   {
-    slug: "radisson-blu-topping-out",
+    slug: "belmara-topping-out",
     category: "Milestone",
     date: "May 2026",
-    title: "Radisson Blu Apartments reaches topping-out in Batumi",
+    title: "Belmara Apartments reaches topping-out in Maravel",
     excerpt:
       "The seafront tower hits its full height ahead of schedule, with interiors fit-out beginning this summer.",
     image: "/images/tower-1.jpg",
   },
   {
-    slug: "wyndham-launch",
+    slug: "calvana-launch",
     category: "Launch",
     date: "Apr 2026",
-    title: "Wyndham Residences opens its second release",
+    title: "Calvana Residences opens its second release",
     excerpt:
       "Strong demand prompts an early second release of studios and one-beds under flexible payment plans.",
     image: "/images/tower-2.jpg",
   },
   {
-    slug: "tatu-city-groundbreaking",
+    slug: "nuvana-city-groundbreaking",
     category: "Expansion",
     date: "Mar 2026",
-    title: "NEXT Amani breaks ground in Kenya's Tatu City",
+    title: "Solara Amani breaks ground in Zamara's Nuvana City",
     excerpt:
       "Our first East African development begins construction inside the 5,000-acre special economic zone.",
     image: "/images/exterior-3.jpg",
   },
   {
-    slug: "batumi-tourism-record",
+    slug: "maravel-tourism-record",
     category: "Market",
     date: "Feb 2026",
-    title: "Batumi posts a record tourism season — what it means for owners",
+    title: "Maravel posts a record tourism season — what it means for owners",
     excerpt:
-      "Higher occupancy and nightly rates continue to support branded-residence yields on the Black Sea coast.",
+      "Higher occupancy and nightly rates continue to support branded-residence yields on the Azure Coast.",
     image: "/images/coast-1.jpg",
   },
   {
@@ -59,17 +59,17 @@ const articles = [
     date: "Jan 2026",
     title: "New owner dashboard brings live earnings to your phone",
     excerpt:
-      "Owners can now track bookings, occupancy and monthly payouts in real time across all NEXT residences.",
+      "Owners can now track bookings, occupancy and monthly payouts in real time across all Solara residences.",
     image: "/images/interior-1.jpg",
   },
   {
-    slug: "dubai-expansion",
+    slug: "halcyon-expansion",
     category: "Expansion",
     date: "Dec 2025",
-    title: "NEXT confirms Dubai pipeline for branded residences",
+    title: "Solara confirms Halcyon City pipeline for branded residences",
     excerpt:
-      "Business Bay site secured as NEXT extends its branded model into the Middle East's deepest market.",
-    image: "/images/dubai-1.jpg",
+      "Marina Quarter site secured as Solara extends its branded model into the Middle East's deepest market.",
+    image: "/images/city-2.jpg",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function NewsPage() {
       <PageHeader
         seed="news"
         eyebrow="News & insight"
-        title="What's happening at NEXT."
+        title="What's happening at Solara."
         intro="Launches, construction milestones and the market context behind them."
       />
 
